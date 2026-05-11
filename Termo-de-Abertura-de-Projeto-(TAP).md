@@ -8,28 +8,40 @@
 Desenvolver uma aplicação de simulador de taxa cambial para uso educacional e aprendizagem de desenvolvimento de software.
 
 ## Justificativa do projeto
-[Nessa secção você deve detalhar objetivos mensuráveis e critérios de sucesso relacionado SMART] Desenvolver uma aplicação de simulador de taxa cambial em até 1
+Desenvolver uma aplicação de simulador de taxa de CEP em até uma semana
 
 ## Descrição do Projeto e principais requisitos
-[Liste necessidades de negócios, descrição de alto nível do projeto ou requisitos do produto para o qual o projeto é realizado]
+Projeto para identificação de endereço a partir de um CEP
+REQ | Descrição | Responsável
+--- | --------- | ------------
+01 | O site tem que consumir a Brasil API para buscar endereço por meio do cep | Dev. FrontEnd
+02 | O site deve implementar o preenchimento automático do endereço ao usuário colocar o cep | Dev. FrontEnd
+
+
 
 ## Equipe do Projeto
-[Defina nomes, responsabilidades e nível de autoridade]
+Murilo - Desenvolvedor FrontEnd | alta autoridade
 
 ## Gerente do Projeto:
-** Patrocinador: **
+Leonid
 
 ## Premissas e Restrições
 [Relacione as premissas e restrições]
 
 ## Entregáveis
-[O que está combinado de ser entregue ao a cada etapa e ao final do projeto]
+| Classificação | Endpoint | Tipo
+| ------ | ------ | -----
+| API | /search-cep | GET
+| ---- | ---------- | ---
+| DOC | TAP | Desenvolvedor
+| DOC | Getting Started | Users
 
 ## Marcos
-[Relacione os principais marcos do projeto]
 | Marcos | Previsão
 | ------ | ------ 
-| |
+| Validação dos requisitos | 10/05/26
+| Inicio da entrega do req 01 | 11/05/26
+| Deploy da aplicação | 11/05/26
 
 ## Riscos
 [Descreva os principais riscos do projeto]
